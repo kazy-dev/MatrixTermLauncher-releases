@@ -1,5 +1,7 @@
 # MatrixTermLauncher
 
+English | [日本語](README.ja.md)
+
 A Matrix-style terminal launcher (home app) for Android.
 
 It was made for the **Unihertz Titan 2 Elite**, which has a physical QWERTY keyboard and a nearly square screen. It runs on other Android phones too, and everything also works with touch alone.
@@ -364,5 +366,5 @@ These are planned but not in this build:
 
 ## Feedback
 
-Bugs and ideas: please open an [issue](../../issues).
+Bugs and ideas: please open an [issue](../../issues). English or Japanese is fine.
 Please include your phone model, Android version and the app version (Settings, or the release name).
